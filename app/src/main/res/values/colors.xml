@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="amber_primary">#D97706</color>
+    <color name="amber_dark">#B45309</color>
+    <color name="amber_light">#FEF3C7</color>
+
+    <color name="emerald_accent">#059669</color>
+    <color name="emerald_light">#D1FAE5</color>
+
+    <color name="coral_alert">#DC2626</color>
+    <color name="coral_light">#FEE2E2</color>
+
+    <color name="warm_bg">#FFFBEB</color>
+    <color name="warm_surface">#FFFFFF</color>
+    <color name="warm_card_alt">#FEF9E7</color>
+    <color name="warm_border">#FDE68A</color>
+
+    <color name="text_primary">#292524</color>
+    <color name="text_secondary">#57534E</color>
+</resources>

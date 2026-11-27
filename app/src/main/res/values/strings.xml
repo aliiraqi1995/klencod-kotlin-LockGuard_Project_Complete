@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">حارس قفل الشاشة</string>
+    <string name="subtitle_guard">التقاط تلقائي بالصورة الأمامية عند محاولة فتح القفل الخاطئة أو تشغيل الشاشة حسب الضبط، مع إغلاق فوري لتوفير البطارية.</string>
+
+    <string name="admin_title">مسؤول الجهاز (كشف المحاولات الفاشلة)</string>
+    <string name="btn_enable_admin">تفعيل مسؤول الجهاز</string>
+    <string name="admin_active">مسؤول الجهاز مفعّل ✓</string>
+
+    <string name="btn_permissions">الأذونات (الكاميرا والإشعارات)</string>
+    <string name="btn_battery">إلغاء قيود البطارية</string>
+    <string name="btn_test_capture">اختبار التقاط صورة الآن</string>
+
+    <string name="mode_title">آلية التشغيل الموفرة للبطارية</string>
+    <string name="mode_failed_only">عند فشل القفل فقط (الأكثر توفيراً للبطارية)</string>
+    <string name="mode_screen_on">عند تشغيل الشاشة أو فشل القفل</string>
+
+    <string name="gallery_title">اللقطات المصورة وسجل الوقت</string>
+    <string name="empty_captures">لا توجد صور ملتقطة حتى الآن. فعّل الأذونات ومسؤول الجهاز أو اضغط اختبار الالتقاط.</string>
+
+    <string name="btn_share">مشاركة</string>
+    <string name="btn_delete">حذف</string>
+    <string name="trigger_failed_unlock">محاولة فتح قفل خاطئة</string>
+    <string name="trigger_screen_on">تشغيل الشاشة</string>
+    <string name="trigger_user_present">فتح الشاشة</string>
+    <string name="trigger_manual_test">اختبار يدوي</string>
+
+    <string name="channel_name">حارس الالتقاط الفوري</string>
+    <string name="channel_desc">يعمل فقط لحظة رصد الحدث لالتقاط الصورة ثم يتوقف فوراً</string>
+    <string name="notif_capturing">جاري التقاط صورة عبر الكاميرا الأمامية...</string>
+
+    <string name="msg_admin_required">يرجى تفعيل مسؤول الجهاز أولاً</string>
+    <string name="msg_camera_perm_required">يرجى منح إذن الكاميرا أولاً</string>
+    <string name="msg_capture_started">تم بدء الالتقاط الفوري...</string>
+    <string name="msg_capture_saved">تم حفظ الصورة وتوقيت الالتقاط بنجاح</string>
+    <string name="msg_capture_failed">تعذر التقاط الصورة في هذه الحالة (قد يمنع النظام التصوير المباشر أثناء القفل الكامل)</string>
+    <string name="msg_photo_deleted">تم حذف الصورة</string>
+</resources>
